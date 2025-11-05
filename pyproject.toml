@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools", "wheel", "setuptools-git-versioning"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "diva-dhcp-server"
+dynamic = ["version"]
+description = "A DHCP server that's quite picky about whom to serve"
+readme = "README.md"
+authors = [
+    { name = "Hinerk" },
+    { name = "ChatGPT, your tireless co-conspirator" },
+]
+requires-python = ">=3.8"
+dependencies = [
+  "scapy",
+]
+
+[project.scripts]
+diva-dhcp = "diva_dhcp:main"
+
+[project.urls]
+Repository = "TODO"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+py-modules = ["diva_dhcp"]
+
+[tool.setuptools-git-versioning]
+enabled = true
